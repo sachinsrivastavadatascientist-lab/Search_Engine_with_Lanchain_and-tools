@@ -1,0 +1,9 @@
+ipykernel
+arxiv
+wikipedia
+sentence_transformers
+langchain-groq
+faiss-cpu
+langchain
+langchain_community
+langchain_huggingface
